@@ -4,12 +4,7 @@
   <meta charset="UTF-8">
   <title>Ультиматум разметки</title>
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background-color: #0a0d12;
       color: #e6edf3;
@@ -45,7 +40,6 @@
       justify-content: center;
       transform: rotate(-6deg);
     }
-
     .duel-cell:nth-child(even) {
       transform: rotate(6deg) scale(0.92);
     }
@@ -55,12 +49,10 @@
       transform-origin: 70px 75px;
       animation: swingHtml 1.4s infinite ease-in-out;
     }
-
     .sword-python {
       transform-origin: 150px 75px;
       animation: swingPython 1.4s infinite ease-in-out;
     }
-
     .clash-spark {
       transform-origin: 110px 55px;
       animation: sparkFlash 1.4s infinite ease-in-out;
@@ -70,12 +62,10 @@
       0%, 100% { transform: rotate(-20deg); }
       45%, 55% { transform: rotate(22deg); }
     }
-
     @keyframes swingPython {
       0%, 100% { transform: rotate(20deg); }
       45%, 55% { transform: rotate(-22deg); }
     }
-
     @keyframes sparkFlash {
       0%, 40%, 60%, 100% { opacity: 0; transform: scale(0.3); }
       50% { opacity: 1; transform: scale(1.4); }
@@ -128,10 +118,9 @@
 
   <main class="learn-html-speak">
     <p>Учись говорить на HTML</p>
-    
     <!-- Если что-то пойдет не так: -->
     <div class="error-404" role="alert">
-      <strong>Ошибка:</strong> или я приду с незакрытым тегом &lt;/div&gt;
+      <strong>Ошибка:</strong> или я прийду с жуком лимитоедом
     </div>
   </main>
 
@@ -146,35 +135,35 @@
         <svg width="220" height="140" viewBox="0 0 220 140" xmlns="http://w3.org">
           <!-- Боец HTML (слева) -->
           <g>
-            <circle cx="55" cy="48" r="14" fill="#e34f26"/>
+            <circle cx="55" cy="48" r="14" fill="#e34f26" />
             <text x="55" y="52" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle" font-family="monospace">&lt;/&gt;</text>
-            <rect x="43" y="65" width="24" height="34" rx="6" fill="#e34f26"/>
-            <line x1="48" y1="99" x2="43" y2="122" stroke="#e34f26" stroke-width="5" stroke-linecap="round"/>
-            <line x1="62" y1="99" x2="67" y2="122" stroke="#e34f26" stroke-width="5" stroke-linecap="round"/>
+            <rect x="43" y="65" width="24" height="34" rx="6" fill="#e34f26" />
+            <line x1="48" y1="99" x2="43" y2="122" stroke="#e34f26" stroke-width="5" stroke-linecap="round" />
+            <line x1="62" y1="99" x2="67" y2="122" stroke="#e34f26" stroke-width="5" stroke-linecap="round" />
             <!-- Меч HTML -->
             <g class="sword-html">
-              <line x1="65" y1="75" x2="112" y2="42" stroke="#ff8c69" stroke-width="4" stroke-linecap="round"/>
-              <line x1="72" y1="64" x2="80" y2="76" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+              <line x1="65" y1="75" x2="112" y2="42" stroke="#ff8c69" stroke-width="4" stroke-linecap="round" />
+              <line x1="72" y1="64" x2="80" y2="76" stroke="#fff" stroke-width="3" stroke-linecap="round" />
             </g>
           </g>
 
           <!-- Боец Python (справа) -->
           <g>
-            <circle cx="165" cy="48" r="14" fill="#3776ab" stroke="#ffd43b" stroke-width="2"/>
+            <circle cx="165" cy="48" r="14" fill="#3776ab" stroke="#ffd43b" stroke-width="2" />
             <text x="165" y="52" font-size="11" font-weight="bold" fill="#ffd43b" text-anchor="middle" font-family="monospace">PY</text>
-            <rect x="153" y="65" width="24" height="34" rx="6" fill="#3776ab"/>
-            <line x1="158" y1="99" x2="153" y2="122" stroke="#ffd43b" stroke-width="5" stroke-linecap="round"/>
-            <line x1="172" y1="99" x2="177" y2="122" stroke="#3776ab" stroke-width="5" stroke-linecap="round"/>
+            <rect x="153" y="65" width="24" height="34" rx="6" fill="#3776ab" />
+            <line x1="158" y1="99" x2="153" y2="122" stroke="#ffd43b" stroke-width="5" stroke-linecap="round" />
+            <line x1="172" y1="99" x2="177" y2="122" stroke="#3776ab" stroke-width="5" stroke-linecap="round" />
             <!-- Меч Python -->
             <g class="sword-python">
-              <line x1="155" y1="75" x2="108" y2="42" stroke="#79c0ff" stroke-width="4" stroke-linecap="round"/>
-              <line x1="148" y1="64" x2="140" y2="76" stroke="#ffd43b" stroke-width="3" stroke-linecap="round"/>
+              <line x1="155" y1="75" x2="108" y2="42" stroke="#79c0ff" stroke-width="4" stroke-linecap="round" />
+              <line x1="148" y1="64" x2="140" y2="76" stroke="#ffd43b" stroke-width="3" stroke-linecap="round" />
             </g>
           </g>
 
           <!-- Искры от удара мечей -->
           <g class="clash-spark">
-            <polygon points="110,32 114,44 126,44 116,51 120,63 110,55 100,63 104,51 94,44 106,44" fill="#ffd43b"/>
+            <polygon points="110,32 114,44 126,44 116,51 120,63 110,55 100,63 104,51 94,44 106,44" fill="#ffd43b" />
           </g>
         </svg>
       `;
